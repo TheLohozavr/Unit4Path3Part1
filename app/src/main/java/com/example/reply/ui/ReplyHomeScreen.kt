@@ -55,7 +55,7 @@ import com.example.reply.data.local.LocalAccountsDataProvider
 fun ReplyHomeScreen(
     replyUiState: ReplyUiState,
     onTabPressed: (MailboxType) -> Unit,
-    onEmailCardPressed: (Int) -> Unit,
+    onEmailCardPressed: (Email) -> Unit,
     onDetailScreenBackPressed: () -> Unit,
     modifier: Modifier = Modifier
 ) {
